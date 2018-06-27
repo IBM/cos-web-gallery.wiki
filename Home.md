@@ -1,6 +1,6 @@
 # Short Name
 
-Name of the code pattern
+Building a simple web gallery application
 
 # Short Description
 
@@ -8,7 +8,7 @@ Short description of the code pattern
 
 # Offering Type
 
-Cognitive | Cloud | Emerging Tech
+Cloud
 
 # Introduction
 
@@ -20,7 +20,7 @@ By Author A and Author B
 
 # Code
 
-* link to code repo
+* https://github.com/IBM/cos-web-gallery
 
 # Demo
 
@@ -48,11 +48,13 @@ When the reader has completed this code pattern, they will understand how to:
 
 # Included components
 
-* [title](link): description
+* [Cloud Foundry](http://cloudfoundry.org/): Build, deploy, and run applications on an open source cloud platform.
+* [Cloud Object Storage](https://console.bluemix.net/catalog/services/object-storage): Build and deliver cost effective apps and services with high reliability and fast speed to market in an unstructured cloud data store.
 
 # Featured technologies
 
-* [title](link): description
+* [Cloud](https://www.ibm.com/developerworks/learn/cloud/): Accessing computer and information technology resources through the Internet.
+* [Node.js](https://nodejs.org/): An open-source JavaScript run-time environment for executing server-side JavaScript code.
 
 # Blog
 
