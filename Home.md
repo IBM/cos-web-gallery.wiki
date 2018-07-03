@@ -4,7 +4,7 @@ Building a simple web gallery application
 
 # Short Description
 
-Short description of the code pattern
+This code pattern serves as a basic example of how you might use IBM Cloud to build a simple web application that interacts with IBM Cloud Object Storage.
 
 # Offering Type
 
@@ -12,19 +12,15 @@ Cloud
 
 # Introduction
 
-Two sentence introduction
+The COS Web Gallery is a simple Node.js app running on IBM Cloud that uses the Express framework to create a basic two tier web app that can pull data from and push data to IBM Cloud Object Storage (COS) using a simple web form.
 
 # Author
 
-By Author A and Author B
+By Steve Bollers and olaph wagoner
 
 # Code
 
 * https://github.com/IBM/cos-web-gallery
-
-# Demo
-
-* link to demo video
 
 # Video
 
@@ -32,12 +28,14 @@ By Author A and Author B
 
 # Overview
 
-Two to three sentences about what the code pattern does and uses.
+The COS Web Gallery is a simple Node.js app running on IBM Cloud that uses the Express framework to create a basic two tier web app that can pull data from and push data to IBM Cloud Object Storage (COS) using a simple web form. At the heart of the server side app is the Node.js IBM COS SDK package which handles the authentication and connectivity to IBM COS. Express handles the routing allowing the business logic to be handled by the controller. The upload form uploads an image to an express route which calls functions from the IBM COS SDK, multer, and multer-s3 functions to upload it to the designated IBM COS bucket. A request for the image gallery view invokes IBM COS SDK functions to get the URL for each image in the bucket. The URL data is sent back in the response and merged with the EJS view template and during the view rendering.
 
 When the reader has completed this code pattern, they will understand how to:
 
-* goal 1
-* goal 2
+* Deploy a Node.js app (optionally using Cloud Foundry)
+* Provision a service instance of Cloud Object Storage
+* Use the Node.js IBM COS SDK to interact with Cloud Object Storage
+
 
 # Flow
 
